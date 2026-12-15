@@ -12,7 +12,7 @@
     "crypto-js": "^4.0.0"
   },
   "devDependencies": {
-    "tsc-watch": "^4.2.3",
+    "tsc-watch": "^4.6.2",
     "typescript": "^3.8.3"
   }
 }
